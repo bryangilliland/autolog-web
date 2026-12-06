@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@import "@fontsource/source-sans-3/400.css";
+@import "@fontsource/source-sans-3/600.css";
+@import "@fontsource/source-sans-3/700.css";
+@import "@fontsource/barlow-condensed/500.css";
+@import "@fontsource/barlow-condensed/600.css";
+
+:root {
+  --paper: #f3efe6;
+  --paper-deep: #e6e0d4;
+  --card: #fffdf8;
+  --ink: #171a17;
+  --muted: #4e574e;
+  --line: #d4ccbe;
+  --forest: #1c2b24;
+  --forest-2: #294033;
+  --amber: #e6a117;
+  --copper: #9a3412;
+  --danger: #9f1239;
+}
+
+@theme inline {
+  --font-sans: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-forest: var(--forest);
+  --color-amber: var(--amber);
+  --color-copper: var(--copper);
+  --color-danger: var(--danger);
+}
+
+body {
+  background: linear-gradient(180deg, #e7e1d4 0%, var(--paper) 240px);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--copper);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
